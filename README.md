@@ -111,3 +111,25 @@ java Air
 ## 📌 Project Type
 
 **Java Mini Project – Airline Reservation System**
+**OUTPUT:**
+<img width="622" height="484" alt="image" src="https://github.com/user-attachments/assets/b86c2b46-c8b5-4069-bca5-63c25e10a4d0" />
+<img width="600" height="226" alt="image" src="https://github.com/user-attachments/assets/5dbd94a7-488c-42e2-a15c-bfb4dbf358ef" />
+<img width="596" height="584" alt="image" src="https://github.com/user-attachments/assets/0937002a-fca5-4bf4-91ab-6c3fa2799fa4" />
+<img width="646" height="579" alt="image" src="https://github.com/user-attachments/assets/fd0a2563-9fb4-4d71-9b4d-faf7334b17cf" />
+<img width="947" height="283" alt="image" src="https://github.com/user-attachments/assets/b8e2effd-41f9-4e5f-a1b7-210289fdab07" />
+<img width="588" height="390" alt="image" src="https://github.com/user-attachments/assets/49b32ab7-866c-4da2-8c85-ae159723dfff" />
+<img width="707" height="327" alt="image" src="https://github.com/user-attachments/assets/02f6c142-2a2f-450a-a234-fbaa90df06a9" />
+<img width="679" height="404" alt="image" src="https://github.com/user-attachments/assets/085df875-c5cc-4384-97af-700f24e22055" />
+<img width="599" height="414" alt="image" src="https://github.com/user-attachments/assets/230022f9-0b22-4a1f-9a87-cad1786c13fd" />
+<img width="665" height="432" alt="image" src="https://github.com/user-attachments/assets/bf92581a-040d-4580-b4b8-4f69f3816f70" />
+<img width="951" height="262" alt="image" src="https://github.com/user-attachments/assets/d9c89c80-c65a-4fb9-b379-95c650b461fc" />
+<img width="935" height="449" alt="image" src="https://github.com/user-attachments/assets/260e3b4b-8c88-4026-ba24-e156d1036ec1" />
+<img width="938" height="331" alt="image" src="https://github.com/user-attachments/assets/5ae4b3ea-65bc-49e6-9867-4394fb08f80c" />
+
+
+
+
+
+
+
+
