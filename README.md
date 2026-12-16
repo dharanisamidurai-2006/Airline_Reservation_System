@@ -98,15 +98,7 @@ java Air
 0. Exit
 ```
 
-## 🎓 Learning Outcomes
 
-- Understanding Object-Oriented Programming in Java.
-- Practical implementation of Java Collections Framework.
-- Learning priority-based data processing.
-- Implementing CRUD operations.
-- Applying regular expressions for input validation.
-- Working with Java Date and Time API.
-- Understanding data organization and management.
 **OUTPUT:**
 <img width="622" height="484" alt="image" src="https://github.com/user-attachments/assets/b86c2b46-c8b5-4069-bca5-63c25e10a4d0" />
 <img width="600" height="226" alt="image" src="https://github.com/user-attachments/assets/5dbd94a7-488c-42e2-a15c-bfb4dbf358ef" />
