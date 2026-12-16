@@ -107,10 +107,6 @@ java Air
 - Applying regular expressions for input validation.
 - Working with Java Date and Time API.
 - Understanding data organization and management.
-
-## 📌 Project Type
-
-**Java Mini Project – Airline Reservation System**
 **OUTPUT:**
 <img width="622" height="484" alt="image" src="https://github.com/user-attachments/assets/b86c2b46-c8b5-4069-bca5-63c25e10a4d0" />
 <img width="600" height="226" alt="image" src="https://github.com/user-attachments/assets/5dbd94a7-488c-42e2-a15c-bfb4dbf358ef" />
